@@ -6,10 +6,12 @@ I build systems inspired by real-world engineering problems in Formula Kite and 
 
 ## Research
 
+[Research portfolio →](https://github.com/koki7262/research-portfolio)
+
 | Project | Focus |
 | --- | --- |
-| **Virtual Race Management System (VRMS)** | Local edge computing, GPS geometry and uncertainty-aware race management |
-| **One-Shot Service Control (OSC)** | Workload estimation, finite-horizon decision making and constrained service control |
+| [Virtual Race Management System (VRMS)](https://github.com/koki7262/research-portfolio/blob/main/vrms.md) | Local edge computing, GPS geometry and uncertainty-aware race management |
+| [One-Shot Service Control (OSC)](https://github.com/koki7262/research-portfolio/blob/main/osc.md) | Workload estimation, finite-horizon decision making and constrained service control |
 | **Automated Camera Tracking** | Low-cost target tracking for water sports; IEICE PRMU 2026 |
 
 ## Projects
